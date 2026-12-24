@@ -6,7 +6,10 @@ pkgver=0.1.0
 pkgrel=1
 pkgdesc="Arch-friendly command line typo and error corrector"
 arch=('any')
-url="https://github.com"
+url="https://github.com/hamBuilder/shit"
+git add PKGBUILD
+git commit -m "https://github.com/hamBuilder/shit"
+git push
 license=('MIT')
 depends=('python' 'bash')
 install="$pkgname.install"
