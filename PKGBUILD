@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Maintainer: the_ham_lord <you@example.com>
+# Maintainer: hamBuilder
 pkgname=shit
 pkgver=0.1.0
 pkgrel=1
