@@ -1,0 +1,8 @@
+post_install() {
+    echo ":: To enable shit in Bash, add this line to your ~/.bashrc:"
+    echo "   source /usr/share/shit/shit.sh"
+}
+
+post_upgrade() {
+    post_install
+}

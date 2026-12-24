@@ -1,0 +1,3 @@
+cd /path/to/shit/folder
+makepkg -si
+pacman -Qi shit
